@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Notes from the Desk | Elliott Laybourne</title>
+    <link>https://elliottlaybourne.com/notes</link>
+    <atom:link href="https://elliottlaybourne.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Timely reads on what is actually moving the market, and why. Educational content only.</description>
+    <language>en</language>
+    <!-- Kit emails every new item to subscribers. Add new posts directly below this line, newest first. Never edit or re-date an old item. -->
+    <item>
+      <title>The Stock Market Just Flipped Into Negative Gamma</title>
+      <link>https://elliottlaybourne.com/notes/negative-gamma-2027</link>
+      <guid isPermaLink="true">https://elliottlaybourne.com/notes/negative-gamma-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 12:58:06 +0700</pubDate>
+      <description>Last week I gave you a line in the sand for the S&amp;P 500, and on Wednesday it broke. Here is why that one level mattered so much, why the market shrugged off bad news right up until it didn't, and what it could mean as the big traders come back to their desks.</description>
+    </item>
+  </channel>
+</rss>

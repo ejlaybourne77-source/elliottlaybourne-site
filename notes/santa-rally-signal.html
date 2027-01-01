@@ -41,10 +41,22 @@ figcaption{font-size:0.85rem;color:var(--dim);margin-top:8px;}
 .disclaimer{font-size:0.85rem;color:var(--dim);}
 .foot{background:var(--navy);color:#8f9bb0;margin-top:40px;} .foot .wrap{max-width:1120px;margin:0 auto;padding:34px 40px;font-size:0.8rem;} .foot .amber{color:var(--amber);}
 @media (max-width:640px){.lead h1{font-size:1.9rem;} .tb-right{gap:14px;} .tb-cta{display:none;}}
+.topbar{position:static;background:#0A0E14;backdrop-filter:none;}
+.topbar-inner{max-width:1080px;padding:22px 24px;justify-content:flex-start;flex-wrap:wrap;gap:10px 34px;}
+.tb-name{font-size:28px;line-height:1.6;margin-right:auto;}
+.tb-right{gap:10px 34px;}
+.tb-link{font-family:"Inter",sans-serif;font-size:22px;line-height:1.6;letter-spacing:0;text-transform:none;color:#e8edf4;}
+.tb-link.active{color:#e8edf4;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;}
+.foot .wrap{max-width:1080px;padding:36px 24px 48px;}
+.foot .ln{display:flex;flex-wrap:wrap;gap:8px 28px;}
+.foot .ln a{color:#e8edf4;font-size:18px;text-decoration:none;}
+.foot p{color:#c5ceda;font-size:16px;line-height:1.6;margin:18px 0 0;max-width:none;text-align:left;}
+.foot p a{color:#e8edf4;}
+@media (max-width:760px){.tb-name{flex:1 1 100%;}.foot .ln a{font-size:17px;}}
 </style></head><body>
 <nav class="topbar"><div class="topbar-inner">
-  <a class="tb-name" href="/index.html">Elliott Laybourne</a>
-  <div class="tb-right"><a class="tb-link" href="/index.html">Home</a><a class="tb-link" href="/education.html">Free Education</a><a class="tb-link active" href="/notes.html">Notes</a><a class="tb-cta" href="/index.html#contact">Get in touch</a></div>
+  <a class="tb-name" href="/">Elliott Laybourne</a>
+  <div class="tb-right"><a class="tb-link" href="/education.html">Free Education</a><a class="tb-link active" href="/notes.html" aria-current="page">Notes</a></div>
 </div></nav>
 <header class="lead"><div class="wrap">
   <div class="eyebrow"><a href="/notes.html">Notes from the Desk</a></div>
@@ -122,5 +134,5 @@ figcaption{font-size:0.85rem;color:var(--dim);margin-top:8px;}
     <p class="disclaimer">Sources: systematic selling of about $270bn over three months, Goldman Sachs (Brian Garrett), December 2026. S&amp;P 500 and VIX:VIX3M data: TradingView daily closes to 16 December 2026. Educational content only, not financial advice.</p>
   </div>
 </article>
-<footer class="foot"><div class="wrap">Coaching &amp; advisory provided by <span class="amber">Fleming Ventures Limited</span> &middot; Hong Kong &middot; Educational content only.</div></footer>
+<footer class="foot"><div class="wrap"><div class="ln"><a href="/education.html">Free Education</a><a href="/notes.html">Notes</a><a href="https://www.youtube.com/@elliottlayb">YouTube</a><a href="https://x.com/elliottlayb">X</a><a href="/privacy">Privacy</a></div><p>This website is run by Fleming Ventures Limited, Hong Kong, CR No. 79533002. You can reach me at <a href="mailto:elliott@flemingventuresltd.com">elliott@flemingventuresltd.com</a>.</p><p>Educational content only. Nothing on this site is financial or investment advice, or a recommendation to buy or sell any financial instrument. Trading carries risk, and you can lose money. No regulated activity is carried on. You are responsible for your own trading decisions. Any performance figures relate to hypothetical or simulated models and are not a guide to future results.</p></div></footer>
 </body></html>
